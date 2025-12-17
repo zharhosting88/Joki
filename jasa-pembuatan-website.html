@@ -1,0 +1,295 @@
+<!DOCTYPE html><html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>zharWeb</title>  <!-- Google Font -->  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet"> 
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet"> 
+  <style>
+    :root{
+      --primary:#ff9800;
+      --dark:#1e1e1e;
+      --light:#ffffff;
+      --gray:#f5f5f5;
+    }
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins',sans-serif;
+    }
+
+    body{
+      background:var(--gray);
+      color:#333;
+    }
+
+    /* ===== NAVBAR ===== */
+    header{
+      position:fixed;
+      top:0;
+      left:0;
+      width:100%;
+      background:rgba(30,30,30,0.9);
+      padding:15px 30px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      z-index:1000;
+    }
+
+    header h1{
+      color:var(--primary);
+      font-size:20px;
+      font-weight:700;
+    }
+
+    nav a{
+      cursor: url("https://i.imgur.com/4VJA6AG.png");
+      color:#fff;
+      margin-left:20px;
+      text-decoration:none;
+      font-size:14px;
+      transition:.3s;
+    }
+
+    nav a:hover{
+      color:var(--primary);
+    }
+
+    /* ===== HERO ===== */
+    .hero{
+      min-height:100vh;
+      background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),url('https://images.unsplash.com/photo-1604908177522-4295c1d56c41') center/cover no-repeat;
+      display:flex;
+      align-items:center;
+      padding:100px 30px 50px;
+    }
+
+    .hero-content{
+      max-width:600px;
+      color:#fff;
+      animation:fadeUp 1.2s ease;
+    }
+
+    .hero-content h2{
+      font-size:36px;
+      margin-bottom:15px;
+    }
+
+    .hero-content p{
+      font-size:16px;
+      margin-bottom:25px;
+      line-height:1.6;
+    }
+
+    .btn{
+      cursor: url("https://i.imgur.com/4VJA6AG.png");
+      display:inline-block;
+      background:var(--primary);
+      color:#fff;
+      padding:12px 25px;
+      border-radius:30px;
+      text-decoration:none;
+      font-weight:600;
+      transition:.3s;
+    }
+
+    .btn:hover{
+      transform:scale(1.05);
+      background:#e68900;
+    }
+
+    /* ===== SECTION ===== */
+    section{
+      padding:80px 30px;
+    }
+
+    .section-title{
+      text-align:center;
+      margin-bottom:50px;
+    }
+
+    .section-title h2{
+      font-size:28px;
+      margin-bottom:10px;
+      color:var(--dark);
+    }
+
+    .section-title p{
+      color:#777;
+    }
+
+    /* ===== MENU ===== */
+    .menu{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+      gap:25px;
+    }
+
+    .menu-card{
+      cursor: url("https://i.imgur.com/FfZfgzb.png");
+      background:#fff;
+      border-radius:15px;
+      padding:25px;
+      text-align:center;
+      box-shadow:0 10px 25px rgba(0,0,0,.1);
+      transition:.3s;
+    }
+
+    .menu-card:hover{
+      transform:translateY(-8px);
+    }
+
+    .menu-card img{
+      width:120px;
+      margin-bottom:15px;
+    }
+
+    .menu-card h3{
+      margin-bottom:8px;
+    }
+
+    .price{
+      color:var(--primary);
+      font-weight:700;
+    }
+
+    /* ===== ABOUT ===== */
+    .about{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:40px;
+      align-items:center;
+    }
+
+    .about img{
+      width:100%;
+      border-radius:20px;
+    }
+
+    .about-text h3{
+      font-size:26px;
+      margin-bottom:15px;
+    }
+
+    .about-text p{
+      line-height:1.7;
+      color:#555;
+    }
+
+    /* ===== CONTACT ===== */
+    .contact{
+      text-align:center;
+    }
+
+    .contact a{
+      margin:10px;
+    }
+
+    /* ===== FOOTER ===== */
+    footer{
+      background:var(--dark);
+      color:#fff;
+      text-align:center;
+      padding:20px;
+    }
+
+    /* ===== ANIMATION ===== */
+    @keyframes fadeUp{
+      from{opacity:0;transform:translateY(30px)}
+      to{opacity:1;transform:translateY(0)}
+    }
+
+    /* ===== RESPONSIVE ===== */
+    @media(max-width:768px){
+      .hero-content h2{font-size:28px}
+      nav{display:none}
+      .about{grid-template-columns:1fr}
+    }
+    .Qr {
+      width: 100%;
+      height: auto;
+      border-radius: 25px;
+    }
+  </style></head>
+<body><header>
+   <h1><i class="fa fa-code"> </i> jasa pembuatan web</h1>
+  <nav>
+    <a href="#menu">Menu</a>
+    <a href="#about">Tentang</a>
+    <a href="#contact">Kontak</a>
+  </nav>
+</header><section class="hero">
+  <div class="hero-content">
+    <h2>Bangun Website Profesional untuk Bisnis Anda</h2>
+    <p>Kami membantu Anda memiliki website modern, cepat, dan responsif untuk meningkatkan kepercayaan dan penjualan.
+Cocok untuk UMKM, personal brand, portofolio, hingga toko online.<br><br>
+👉 Website cepat • Desain modern • Mobile friendly.</p>
+    <a href="#menu" class="btn">Lihat produk</a>
+  </div>
+</section><section id="menu">
+  <div class="section-title">
+    <h2>price list product</h2>
+    <p>Pilihan produk andalan kami</p>
+  </div>  <div class="menu">
+    <div class="menu-card" data-aos="zoom-in-up" data-aos-duration="2000">
+      <img src="https://i.imgur.com/MPPwSca.png" />
+      <h3>pembuatan ai</h3>
+      <p class="price">Rp 180.000</p>
+    </div>
+    <div class="menu-card" data-aos="zoom-in-up" data-aos-duration="2000">
+      <img src="https://i.imgur.com/fqa3fWV.png" />
+      <h3>web toko online</h3>
+      <p class="price">Rp 550.000</p>
+    </div>
+    <div class="menu-card" data-aos="zoom-in-up" data-aos-duration="2000">
+      <img src="https://i.imgur.com/o4feHzF.png" />
+      <h3>web profil</h3>
+      <p class="price">Rp 200.000</p>
+    </div>
+    <div class="menu-card" data-aos="zoom-in-up" data-aos-duration="2000">
+      <img src="https://i.imgur.com/3vE3Pln.png" />
+      <h3>landing page</h3>
+      <p class="price">Rp 250.000</p>
+    </div>
+  </div>
+</section><section id="about">
+  <div class="section-title">
+    <h2>Tentang Kami</h2>
+  </div>  <div class="about">
+    <img src="https://i.imgur.com/NGFZeKp.png" />
+    <div class="about-text">
+      <h3>zharWeb</h3>
+      <p>Kami membantu Anda membangun website modern, responsif, dan profesional sesuai kebutuhan bisnis maupun personal.
+Desain rapi, performa optimal, dan kemudahan akses di semua perangkat adalah prioritas kami.</p>
+    </div>
+  </div>
+</section><section id="contact" class="contact">
+  <div class="section-title">
+    <h2>Pesan Sekarang</h2>
+    <p>Hubungi kami langsung</p>
+  </div>
+  
+  <a href="https://wa.me/628567928153?text=>+terima+kasih+sudah+mempercayai+zharWeb" class="btn"><i class="fa-brands fa-whatsapp"> </i> WhatsApp</a> 
+  <a href="https://t.me/JasaPembuatanWeb3" class="btn"><i class="fa-brands fa-telegram"> </i> telegram</a>
+  <a href="https://www.instagram.com/zhar_aje?igsh=aa240Mmo1YmFkMDJz" alt="ig" class="btn"><i class="fa-brands fa-instagram"> </i> instagram</a>
+  
+
+</section><footer>
+  <p>© 2025 semua hak cipta dilindungi.</p>
+</footer><script>
+  // efek scroll navbar
+  window.addEventListener('scroll',()=>{
+    const header=document.querySelector('header');
+    header.style.background=window.scrollY>50?'#1e1e1e':'rgba(30,30,30,0.9)';
+  })
+</script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js">  
+</script> 
+<script>
+  AOS.init();  
+</script>
+</body>
+</html>
